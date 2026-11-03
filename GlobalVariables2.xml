@@ -76,4 +76,14 @@
 		<item id="73" description="Message count from CAN init" name="CANBus RX Count" size="4" scale="1" offset="0" units="" min="0" max="4294967295" dtu="0" />
 		<item id="74" description="HVESS State of Charge" name="SOC" size="1" scale="0.4" offset="0" units="%" min="0" max="255" dtu="1" />
 		<item id="75" description="The Current of the high voltage bus, as measured by the High Voltage Energy Storage System" name="HVESS  Bus Current" size="4" scale="1" offset="2147483647" units="uA" min="0" max="4294967295" dtu="0" />
+		<item id="76" description="Device Registration, plug-in, plug-out state" name="Device State" size="1" scale="1" offset="0" units="" min="0" max="255" dtu="1" />
+		<item id="77" description="Temperature 5 Value" name="Temperature 5" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="78" description="Temperature 6 Value" name="Temperature 6" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="79" description="Temperature 7 Value" name="Temperature 7" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="80" description="Temperature 8 Value" name="Temperature 8" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="81" description="Temperature 5 Low Resolution Value" name="Temperature 5 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="82" description="Temperature 6 Low Resolution Value" name="Temperature 6 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="83" description="Temperature 7 Low Resolution Value" name="Temperature 7 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="84" description="Temperature 8 Low Resolution Value" name="Temperature 8 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="85" description="28 Event Data Bytes - This is the data portion after the 1 byte tag value and the 3 byte reference" name="28 Event Data Bytes" size="28" scale="1" offset="0" units="" min="0" max="255" dtu="0" />
 </GlobalVariables>

@@ -211,4 +211,18 @@
 		<item id="209" description="Available for Re-use" name="Available" dtu="0" />
 		<item id="210" description="While true the MHub will try to maintain a connection to the MQTT broker. " name="MQTT Connect" dtu="1" />
 		<item id="211" description="indicates if MQTT is currently connected to the broker" name="MQTT Connected" dtu="1" />
+		<item id="212" description="Available for Re-use" name="Available" dtu="0" />
+		<item id="213" description="Temperature sensor 5 is above the set limit" name="Temperature 5 High" dtu="1" />
+		<item id="214" description="Temperature sensor 6 is above the set limit" name="Temperature 6 High" dtu="1" />
+		<item id="215" description="Temperature sensor 7 is above the set limit" name="Temperature 7 High" dtu="1" />
+		<item id="216" description="Temperature sensor 8 is above the set limit" name="Temperature 8 High" dtu="1" />
+		<item id="217" description="Temperature sensor 5 is below the set limit" name="Temperature 5 Low" dtu="1" />
+		<item id="218" description="Temperature sensor 6 is below the set limit" name="Temperature 6 Low" dtu="1" />
+		<item id="219" description="Temperature sensor 7 is below the set limit" name="Temperature 7 Low" dtu="1" />
+		<item id="220" description="Temperature sensor 8 is below the set limit" name="Temperature 8 Low" dtu="1" />
+		<item id="221" description="Temperature sensor 5 is back into the normal range" name="Temperature 5 Normal" dtu="1" />
+		<item id="222" description="Temperature sensor 6 is back into the normal range" name="Temperature 6 Normal" dtu="1" />
+		<item id="223" description="Temperature sensor 7 is back into the normal range" name="Temperature 7 Normal" dtu="1" />
+		<item id="224" description="Temperature sensor 8 is back into the normal range" name="Temperature 8 Normal" dtu="1" />
+		<item id="225" description="Active Hours for Event Generation and Threshold Checking" name="Active Hours" dtu="1" />
 </GlobalFlags>

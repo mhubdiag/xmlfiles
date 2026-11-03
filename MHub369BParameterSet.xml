@@ -1,4 +1,4 @@
-<MhubParameterSet created="2026-09-29T17:19:32+02:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MhubParameterSet created="2026-11-03T15:12:07+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Category name="Accelerometer">
 		<Parameter name="Acc Max Bump Duration " level="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0">
 			<Values min="0" max="255" default="50" previous="" current="" units="10ms" />
@@ -3015,7 +3015,7 @@ may be significantly worse than fixes using only broadcast ephemerides.
 			<Notes>GPS Aid Request Disabled. To Not Allow the unit to request GPS Aid from MProfiler.</Notes>
 		</Parameter>
 		<Parameter name="GPS Aid Request Interval" level="10" datatype="Word" address="759" length="2" bitmask="255" dtu="0">
-			<Values min="1800" max="65500" default="10800" previous="" current="" units="" />
+			<Values min="1800" max="65500" default="86400" previous="" current="" units="" />
 			<Help>Minimum time GPS will wait between GPS Aid requests in seconds</Help>
 			<Notes>Minimum time GPS will wait between GPS Aid requests in seconds</Notes>
 		</Parameter>
@@ -3814,6 +3814,11 @@ All other values have no effect. </Notes>
 			<Values min="0" max="0" default="" previous="" current="" units="" />
 			<Help>MSISDN of SIM cards that are allowed to send commands to the MHub. NOTE: Using short numbers (less than 9 digits) degrades the security provided by this feature.</Help>
 			<Notes>MSISDN of SIM cards that are allowed to send commands to the MHub. NOTE: Using short numbers (less than 9 digits) degrades the security provided by this feature.</Notes>
+		</Parameter>
+		<Parameter name="Service Centre Address (1)" level="10" datatype="String" address="1024" length="21" bitmask="255" dtu="0">
+			<Values min="0" max="0" default="" previous="" current="" units="" />
+			<Help>Primary Service Centre Address</Help>
+			<Notes>When communicating over SMS, the Service Center Address is used, this can also be called SMSC, and will be provided by the GSM service provider.</Notes>
 		</Parameter>
 		<Parameter name="SMS Destination Address" level="5" datatype="String" address="1125" length="21" bitmask="255" dtu="0">
 			<Values min="0" max="0" default="" previous="" current="" units="" />
@@ -5148,22 +5153,22 @@ Calibrate Thermistor reading for correct temperature read out</Notes>
 			<Help>Temperature 6 Low Threshold</Help>
 			<Notes>The value of this parameter specifies the low temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the low threshold is to be -10 celcius then set the value to 40.</Notes>
 		</Parameter>
-		<Parameter name="Temperature 7 High Threshold" level="10" datatype="Byte" address="2493" length="1" bitmask="255" dtu="1">
+		<Parameter name="Temperature 7 High Threshold" level="10" datatype="Byte" address="2494" length="1" bitmask="255" dtu="1">
 			<Values min="0" max="255" default="130" previous="" current="" units="Celcius" />
 			<Help>Temperature 7 High Threshold</Help>
 			<Notes>The value of this parameter specifies the high temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the high threshold is to be -10 celcius then set it to 40. </Notes>
 		</Parameter>
-		<Parameter name="Temperature 7 Low Threshold" level="10" datatype="Byte" address="2494" length="1" bitmask="255" dtu="1">
+		<Parameter name="Temperature 7 Low Threshold" level="10" datatype="Byte" address="2495" length="1" bitmask="255" dtu="1">
 			<Values min="0" max="255" default="50" previous="" current="" units="Celcius" />
 			<Help>Temperature 7 Low Threshold</Help>
 			<Notes>The value of this parameter specifies the low temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the low threshold is to be -10 celcius then set the value to 40.</Notes>
 		</Parameter>
-		<Parameter name="Temperature 8 High Threshold" level="10" datatype="Byte" address="2495" length="1" bitmask="255" dtu="1">
+		<Parameter name="Temperature 8 High Threshold" level="10" datatype="Byte" address="2496" length="1" bitmask="255" dtu="1">
 			<Values min="0" max="255" default="130" previous="" current="" units="Celcius" />
 			<Help>Temperature 8 High Threshold</Help>
 			<Notes>The value of this parameter specifies the high temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the high threshold is to be -10 celcius then set it to 40. </Notes>
 		</Parameter>
-		<Parameter name="Temperature 8 Low Threshold" level="10" datatype="Byte" address="2496" length="1" bitmask="255" dtu="1">
+		<Parameter name="Temperature 8 Low Threshold" level="10" datatype="Byte" address="2497" length="1" bitmask="255" dtu="1">
 			<Values min="0" max="255" default="50" previous="" current="" units="Celcius" />
 			<Help>Temperature 8 Low Threshold</Help>
 			<Notes>The value of this parameter specifies the low temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the low threshold is to be -10 celcius then set the value to 40.</Notes>

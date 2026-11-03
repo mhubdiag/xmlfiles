@@ -1,4 +1,4 @@
-<MhubParameterSet created="2026-09-29T17:19:32+02:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MhubParameterSet created="2026-11-03T15:12:07+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Category name="Accelerometer">
 		<Parameter name="Acc Max Bump Duration " level="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0">
 			<Values min="0" max="255" default="50" previous="" current="" units="10ms" />
@@ -2569,7 +2569,7 @@ may be significantly worse than fixes using only broadcast ephemerides.
 			<Notes>GPS Aid Request Disabled. To Not Allow the unit to request GPS Aid from MProfiler.</Notes>
 		</Parameter>
 		<Parameter name="GPS Aid Request Interval" level="10" datatype="Word" address="759" length="2" bitmask="255" dtu="0">
-			<Values min="1800" max="65500" default="10800" previous="" current="" units="" />
+			<Values min="1800" max="65500" default="86400" previous="" current="" units="" />
 			<Help>Minimum time GPS will wait between GPS Aid requests in seconds</Help>
 			<Notes>Minimum time GPS will wait between GPS Aid requests in seconds</Notes>
 		</Parameter>

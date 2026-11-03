@@ -35,10 +35,10 @@
 		<data config="0" name="Altitude" size="2" scale="1" offset="0" units="m" min="0" max="65535"/>
 	</tag>
 	<tag id="8" description="StandardTemperatureData">
-		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
-		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
-		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
-		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
+		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
+		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
+		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 		<data config="0" name="TemperatureStatus" size="1" scale="1" offset="0" units="" min="0" max="255"/>
 	</tag>
 	<tag id="9" description="TransmissionStatus">
@@ -135,55 +135,55 @@
 	</tag>
 	<tag id="31" description="Temperature1HighException">
 		<data config="1" name="Temperature1HighThreshold" size="1" scale="1" offset="-50" units="Celcius" min="0" max="255"/>
-		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="32" description="Temperature1LowException">
 		<data config="1" name="Temperature1LowThreshold" size="1" scale="1" offset="-50" units="Celcius" min="0" max="255"/>
-		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="33" description="Temperature1NormalData">
 		<data config="1" name="Temperature1HighThreshold" size="1" scale="1" offset="-50" units="Celcius" min="0" max="255"/>
 		<data config="1" name="Temperature1LowThreshold" size="1" scale="1" offset="-50" units="Celcius" min="0" max="255"/>
-		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="34" description="Temperature2HighException">
 		<data config="1" name="Temperature2HighThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="35" description="Temperature2LowException">
 		<data config="1" name="Temperature2LowThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="36" description="Temperature2NormalData">
 		<data config="1" name="Temperature2HighThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
 		<data config="1" name="Temperature2LowThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="37" description="Temperature3HighException">
 		<data config="1" name="Temperature3HighThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="38" description="Temperature3LowException">
 		<data config="1" name="Temperature3LowThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="39" description="Temperature3NormalData">
 		<data config="1" name="Temperature3HighThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
 		<data config="1" name="Temperature3LowThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="40" description="Temperature4HighException">
 		<data config="1" name="Temperature4HighThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="41" description="Temperature4LowException">
 		<data config="1" name="Temperature4LowThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="42" description="Temperature4NormalData">
 		<data config="1" name="Temperature4HighThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
 		<data config="1" name="Temperature4LowThreshold" size="1" scale="1" offset="-50" units="Celsius" min="0" max="255"/>
-		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150"/>
+		<data config="0" name="Temperature4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205"/>
 	</tag>
 	<tag id="43" description="MainsVoltageData">
 		<data config="1" name="MainVoltageLowThreshold" size="1" scale="1" offset="0" units="0.1 V" min="0" max="255"/>
@@ -343,7 +343,7 @@
 		<data config="0" name="DriverID32Bit" size="4" scale="1" offset="0" units="" min="0" max="4294967295"/>
 	</tag>
 	<tag id="64" description="DatathatFollowsFormat-Src|Size|Index">
-		<data config="0" name="Delay" size="2" scale="1" offset="0" units="Seconds" min="0" max="65535"/>
+		<data config="0" name="28EventDataBytes" size="28" scale="1" offset="0" units="" min="0" max="255"/>
 	</tag>
 	<events>
 		<event id="1" description="Periodic Position">
@@ -551,6 +551,11 @@
 			</tags>
 		</event>
 		<event id="86" description="J1939 Switch State Change">
+			<tags>
+				<tag id="14" description="Generic 31 Bytes" />
+			</tags>
+		</event>
+		<event id="87" description="J1939 Generic">
 			<tags>
 				<tag id="14" description="Generic 31 Bytes" />
 			</tags>

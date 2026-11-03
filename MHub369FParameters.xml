@@ -1,4 +1,4 @@
-<MHubParameters unitTypeID="20" unitType="MHub369F" created="2026-09-29T17:19:05+02:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MHubParameters unitTypeID="20" unitType="MHub369F" created="2026-11-03T15:11:53+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Parameters>
 		<Parameter parID="1385" level="0" status="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0" units="10ms" min="0" max="255" >
 			<parValues default="50" mhub="" current="" prev="" />
@@ -4206,7 +4206,7 @@ DO NOT CHANGE THIS VALUE WITHOUT CONSULTING RELEVANT DOCUMENTATION."</parNotes>
 			</parInfo>
 		</Parameter>
 		<Parameter parID="1340" level="10" status="0" datatype="Word" address="759" length="2" bitmask="255" dtu="0" units="" min="1800" max="65500" >
-			<parValues default="10800" mhub="" current="" prev="" />
+			<parValues default="86400" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
 				<parName>GPS Aid Request Interval</parName>
 				<parDescription>"Minimum time GPS will wait between GPS Aid requests in seconds"</parDescription>
@@ -7435,6 +7435,14 @@ This list is maintained through automated processes and should not be modified m
 				<parNotes>"None"</parNotes>
 			</parInfo>
 		</Parameter>
+		<Parameter parID="103" level="10" status="0" datatype="String" address="1024" length="21" bitmask="255" dtu="0" units="" min="0" max="0" >
+			<parValues default="" mhub="" current="" prev="" />
+			<parInfo similarToparID="0">
+				<parName>Service Centre Address (1)</parName>
+				<parDescription>"Primary Service Centre Address"</parDescription>
+				<parNotes>"When communicating over SMS, the Service Center Address is used, this can also be called SMSC, and will be provided by the GSM service provider."</parNotes>
+			</parInfo>
+		</Parameter>
 		<Parameter parID="1224" level="10" status="0" datatype="Byte" address="3687" length="1" bitmask="255" dtu="1" units="" min="0" max="255" >
 			<parValues default="0" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
@@ -8047,7 +8055,7 @@ First byte of data defines template of data"</parNotes>
 				<parNotes>"The value of this parameter specifies the low temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the low threshold is to be -10 celcius then set the value to 40."</parNotes>
 			</parInfo>
 		</Parameter>
-		<Parameter parID="1908" level="10" status="0" datatype="Byte" address="2493" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
+		<Parameter parID="1908" level="10" status="0" datatype="Byte" address="2494" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
 			<parValues default="130" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
 				<parName>Temperature 7 High Threshold</parName>
@@ -8055,7 +8063,7 @@ First byte of data defines template of data"</parNotes>
 				<parNotes>"The value of this parameter specifies the high temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the high threshold is to be -10 celcius then set it to 40. "</parNotes>
 			</parInfo>
 		</Parameter>
-		<Parameter parID="1909" level="10" status="0" datatype="Byte" address="2494" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
+		<Parameter parID="1909" level="10" status="0" datatype="Byte" address="2495" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
 			<parValues default="50" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
 				<parName>Temperature 7 Low Threshold</parName>
@@ -8063,7 +8071,7 @@ First byte of data defines template of data"</parNotes>
 				<parNotes>"The value of this parameter specifies the low temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the low threshold is to be -10 celcius then set the value to 40."</parNotes>
 			</parInfo>
 		</Parameter>
-		<Parameter parID="1910" level="10" status="0" datatype="Byte" address="2495" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
+		<Parameter parID="1910" level="10" status="0" datatype="Byte" address="2496" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
 			<parValues default="130" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
 				<parName>Temperature 8 High Threshold</parName>
@@ -8071,7 +8079,7 @@ First byte of data defines template of data"</parNotes>
 				<parNotes>"The value of this parameter specifies the high temperature threshold of temperature sensor 1. Note that the units of this parameter are celcius+50. Thus if the value for the high threshold is to be -10 celcius then set it to 40. "</parNotes>
 			</parInfo>
 		</Parameter>
-		<Parameter parID="1911" level="10" status="0" datatype="Byte" address="2496" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
+		<Parameter parID="1911" level="10" status="0" datatype="Byte" address="2497" length="1" bitmask="255" dtu="1" units="Celcius" min="0" max="255" >
 			<parValues default="50" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
 				<parName>Temperature 8 Low Threshold</parName>
@@ -9699,6 +9707,7 @@ n deltaV = N x 0.02
 				<catParameter parID="1028" />
 				<catParameter parID="1029" />
 				<catParameter parID="1030" />
+				<catParameter parID="103" />
 				<catParameter parID="122" />
 				<catParameter parID="18" />
 				<catParameter parID="1031" />

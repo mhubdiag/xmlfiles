@@ -21,10 +21,10 @@
 		<item id="18" description="The current GSM Area Code" name="GSM Area" size="2" scale="1" offset="0" units="" min="0" max="65535" dtu="0" />
 		<item id="19" description="The current GSM Cell ID" name="GSM Cell ID" size="2" scale="1" offset="0" units="" min="0" max="65535" dtu="0" />
 		<item id="20" description="The current GSM RSSI" name="GSM RSSI" size="1" scale="1" offset="0" units="dB" min="0" max="99" dtu="1" />
-		<item id="21" description="Temperature Value from Temperature Sensor 1." name="Temperature 1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150" dtu="1" />
-		<item id="22" description="Temperature Value from Temperature Sensor 2." name="Temperature 2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150" dtu="1" />
-		<item id="23" description="Temperature Value from Temperature Sensor 3." name="Temperature 3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150" dtu="1" />
-		<item id="24" description="Temperature Value from Temperature Sensor 4." name="Temperature 4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="150" dtu="1" />
+		<item id="21" description="Temperature 1 Value" name="Temperature 1" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="22" description="Temperature 2 Value" name="Temperature 2" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="23" description="Temperature 3 Value" name="Temperature 3" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="24" description="Temperature 4 Value" name="Temperature 4" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
 		<item id="25" description="The current Power Mode of the box" name="Power Mode" size="1" scale="1" offset="0" units="" min="0" max="255" dtu="0" />
 		<item id="26" description="The Year part of the date" name="Year" size="1" scale="1" offset="2000" units="Years" min="2000" max="2255" dtu="1" />
 		<item id="27" description="The Month part of the Date" name="Month" size="1" scale="1" offset="0" units="Month" min="1" max="12" dtu="1" />
@@ -184,15 +184,15 @@
 		<item id="182" description="Custom 2 Variable 5" name="Custom 2 Variable 5" size="1" scale="1" offset="0" units="" min="0" max="255" dtu="1" />
 		<item id="183" description="Custom 2 Variable 6" name="Custom 2 Variable 6" size="1" scale="1" offset="0" units="" min="0" max="255" dtu="1" />
 		<item id="184" description="The Lower 4 bytes of the Passenger ID as read from the Driver Key when last presented by the Passenger" name="Passenger ID Button" size="4" scale="1" offset="0" units="" min="0" max="4294967295" dtu="0" />
-		<item id="185" description="Temperature 1 Low Resolution    50 == 0 DegreesC" name="Temperature 1 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
-		<item id="186" description="Temperature 2 Low Resolution    50 == 0 DegreesC" name="Temperature 2 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
-		<item id="187" description="Temperature 3 Low Resolution    50 == 0 DegreesC" name="Temperature 3 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
-		<item id="188" description="Temperature 4 Low Resolution    50 == 0 DegreesC" name="Temperature 4 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
+		<item id="185" description="Temperature 1 Low Resolution Value" name="Temperature 1 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
+		<item id="186" description="Temperature 2 Low Resolution Value" name="Temperature 2 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
+		<item id="187" description="Temperature 3 Low Resolution Value" name="Temperature 3 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
+		<item id="188" description="Temperature 4 Low Resolution Value" name="Temperature 4 Low Res" size="1" scale="1" offset="-50" units="Celcius" min="-50" max="205" dtu="0" />
 		<item id="189" description="Engine Load - CANBus" name="Engine Load" size="1" scale="1" offset="0" units="%" min="0" max="255" dtu="1" />
 		<item id="190" description="Li-Ion Battery Voltage" name="Li-Ion Voltage" size="2" scale="0.01" offset="0" units="V" min="0" max="5.0" dtu="1" />
 		<item id="191" description="Number of Trips" name="Insurance Trips" size="1" scale="1" offset="0" units="" min="0" max="255" dtu="0" />
 		<item id="192" description="Total Distance Traveled" name="Insurance Total Trip Distance" size="4" scale="1" offset="0" units="m" min="0" max="4294967295" dtu="0" />
-		<item id="193" description="Total Time Traveled" name="Insurance Total Trip Time" size="4" scale="1" offset="0" units="Seconds" min="0" max="4294967295" dtu="0" />
+		<item id="193" description="Total Time Traveled" name="Insurance Total Trip Time" size="4" scale="1" offset="0" units="Seconds" min="0" max="4294967295" dtu="1" />
 		<item id="194" description="Total Time in Slot 1" name="Insurance Time in Slot 1" size="4" scale="1" offset="0" units="Seconds" min="0" max="4294967295" dtu="0" />
 		<item id="195" description="Total Time in Slot 2" name="Insurance Time in Slot 2" size="4" scale="1" offset="0" units="Seconds" min="0" max="4294967295" dtu="0" />
 		<item id="196" description="Max Speed" name="Insurance Max Speed" size="1" scale="1" offset="0" units="km/h" min="0" max="255" dtu="0" />
@@ -331,4 +331,14 @@
 		<item id="329" description="Message count from CAN init" name="CANBus RX Count" size="4" scale="1" offset="0" units="" min="0" max="4294967295" dtu="0" />
 		<item id="330" description="HVESS State of Charge" name="SOC" size="1" scale="0.4" offset="0" units="%" min="0" max="255" dtu="1" />
 		<item id="331" description="The Current of the high voltage bus, as measured by the High Voltage Energy Storage System" name="HVESS  Bus Current" size="4" scale="1" offset="2147483647" units="uA" min="0" max="4294967295" dtu="0" />
+		<item id="332" description="Device Registration, plug-in, plug-out state" name="Device State" size="1" scale="1" offset="0" units="" min="0" max="255" dtu="1" />
+		<item id="333" description="Temperature 5 Value" name="Temperature 5" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="334" description="Temperature 6 Value" name="Temperature 6" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="335" description="Temperature 7 Value" name="Temperature 7" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="336" description="Temperature 8 Value" name="Temperature 8" size="2" scale="0.0625" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="337" description="Temperature 5 Low Resolution Value" name="Temperature 5 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="338" description="Temperature 6 Low Resolution Value" name="Temperature 6 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="339" description="Temperature 7 Low Resolution Value" name="Temperature 7 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="340" description="Temperature 8 Low Resolution Value" name="Temperature 8 Low Res" size="1" scale="1" offset="-50" units="Degrees C" min="-50" max="205" dtu="1" />
+		<item id="341" description="28 Event Data Bytes - This is the data portion after the 1 byte tag value and the 3 byte reference" name="28 Event Data Bytes" size="28" scale="1" offset="0" units="" min="0" max="255" dtu="0" />
 </GlobalVariables>

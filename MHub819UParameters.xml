@@ -1,4 +1,4 @@
-<MHubParameters unitTypeID="19" unitType="MHub819U" created="2026-09-29T17:19:05+02:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MHubParameters unitTypeID="19" unitType="MHub819U" created="2026-11-03T15:11:53+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Parameters>
 		<Parameter parID="1385" level="0" status="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0" units="10ms" min="0" max="255" >
 			<parValues default="50" mhub="" current="" prev="" />
@@ -4292,7 +4292,7 @@ DO NOT CHANGE THIS VALUE WITHOUT CONSULTING RELEVANT DOCUMENTATION."</parNotes>
 			</parInfo>
 		</Parameter>
 		<Parameter parID="1340" level="10" status="0" datatype="Word" address="759" length="2" bitmask="255" dtu="0" units="" min="1800" max="65500" >
-			<parValues default="10800" mhub="" current="" prev="" />
+			<parValues default="86400" mhub="" current="" prev="" />
 			<parInfo similarToparID="0">
 				<parName>GPS Aid Request Interval</parName>
 				<parDescription>"Minimum time GPS will wait between GPS Aid requests in seconds"</parDescription>

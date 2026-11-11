@@ -1,4 +1,4 @@
-<MHubParameters unitTypeID="19" unitType="MHub819U" created="2026-11-03T15:11:53+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MHubParameters unitTypeID="19" unitType="MHub819U" created="2026-11-11T17:53:12+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Parameters>
 		<Parameter parID="1385" level="0" status="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0" units="10ms" min="0" max="255" >
 			<parValues default="50" mhub="" current="" prev="" />
@@ -5200,15 +5200,30 @@ can cause undefined behaviour if used on earlier firmware versions."</parNotes>
 			<parInfo similarToparID="0">
 				<parName>Input/Output C Function</parName>
 				<parDescription>"Input/Output C Function"</parDescription>
-				<parNotes>"Input/Output C Function Configuration: Default Input/Output 3
-1 Input 3
-2 Input 4
+				<parNotes>"Input/Output C Function Configuration: Default (0) Input 3, and the pin is also driven by Output 3.
+As an input:
+1 Input 1
+2 Input 2
 4 Ignition
-8 RPM
-16 Speed
-32 Output 3
-64 Output 4
-128 Invert Logic"</parNotes>
+5 Input 3
+6 Input 4
+32 Output 1 follows this pin
+33 Output 3 follows this pin
+34 Output 4 follows this pin
+As an output:
+65 Output 1
+66 Output 2
+68 Ignition
+69 Output 3
+70 Output 4
+72 Buzzer
+80 Vehicle immobilised
+81 Over-current indication (MHub369 only)
+96 One-Wire LED 1 (on the 846-3, 846-4 and 819 this drives pin D instead: firmware bug)
+Add 128 to invert the logic (not applied to 32-34).
+These are single values, not bits to add together. RPM and Speed are not available on this pin.
+Do not use 64 or 192: they also make Output 2 follow the pin.
+MHub846 and 846-2: not used, pin C is always Input 3. 846-3/846-4/819 firmware before July 2021 used a bitmap."</parNotes>
 			</parInfo>
 		</Parameter>
 		<Parameter parID="1828" level="10" status="0" datatype="Byte" address="2408" length="1" bitmask="255" dtu="0" units="" min="0" max="255" >
@@ -5216,15 +5231,31 @@ can cause undefined behaviour if used on earlier firmware versions."</parNotes>
 			<parInfo similarToparID="0">
 				<parName>Input/Output D Function</parName>
 				<parDescription>"Input/Output D Function"</parDescription>
-				<parNotes>"Input/Output D Function Configuration: Default Input/Output 4
-1 Input 3
-2 Input 4
+				<parNotes>"Input/Output D Function Configuration: Default (0) Input 4, and the pin is also driven by Output 4.
+As an input:
+1 Input 1
+2 Input 2
 4 Ignition
-8 RPM
-16 Speed
-32 Output 3
-64 Output 4
-128 Invert Logic"</parNotes>
+5 Input 3
+6 Input 4
+32 Output 1 follows this pin
+33 Output 3 follows this pin
+34 Output 4 follows this pin
+As an output:
+65 Output 1
+66 Output 2
+68 Ignition
+69 Output 3
+70 Output 4
+72 Buzzer
+80 Vehicle immobilised
+81 Over-current indication (MHub369 only)
+96 One-Wire LED 1
+Add 128 to invert the logic (not applied to 32-34).
+These are single values, not bits to add together. RPM and Speed are not available on this pin.
+Do not use 64 or 192: they also make Output 2 follow the pin.
+If Driver Key Used and Driver Key LEDs Enable are both set, this pin follows One-Wire LED 1 whatever this value is.
+MHub846 and 846-2: not used, pin D is always Input 4. 846-3/846-4/819 firmware before July 2021 used a bitmap."</parNotes>
 			</parInfo>
 		</Parameter>
 		<Parameter parID="1068" level="10" status="0" datatype="Word" address="2034" length="2" bitmask="255" dtu="0" units="" min="0" max="1440" >

@@ -1,4 +1,4 @@
-<MHubParameters unitTypeID="14" unitType="MHub8376" created="2026-11-11T17:53:13+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MHubParameters unitTypeID="14" unitType="MHub8376" created="2026-12-02T11:24:06+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Parameters>
 		<Parameter parID="1385" level="0" status="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0" units="10ms" min="0" max="255" >
 			<parValues default="50" mhub="" current="" prev="" />

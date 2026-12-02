@@ -1,4 +1,4 @@
-<MhubParameterSet created="2026-11-11T17:53:16+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
+<MhubParameterSet created="2026-12-02T11:24:08+01:00" xmlns="http://tempuri.org/XMLFile1.xsd">
 	<Category name="Accelerometer">
 		<Parameter name="Acc Max Bump Duration " level="0" datatype="Byte" address="592" length="1" bitmask="255" dtu="0">
 			<Values min="0" max="255" default="50" previous="" current="" units="10ms" />
@@ -3759,10 +3759,11 @@ None</Notes>
 		<Parameter name="MQTT Control" level="10" datatype="Byte" address="1580" length="1" bitmask="255" dtu="0">
 			<Values min="0" max="255" default="0" previous="" current="" units="" />
 			<Help>Controls MQTT Functionality</Help>
-			<Notes>Controls MQTT Functionality
-
-73 - Disable MQTT connection on boot
-All other values have no effect. </Notes>
+			<Notes>Controls automatic MQTT connections.
+73 – No automatic connections.
+0 – No periodic connections. A 30 minute connection after a cold power-up, and a 5 minute connection after each daily reset (spread over 30 minutes per unit).
+1–255 (except 73) – Hours between automatic connections, counted from when the previous connection closed. A 30 minute connection is also made after a cold power-up.
+An automatic connection stays up for 10 minutes; incoming data keeps it up for at least another 10 minutes. During a sleep scan a due connection lasts 5 minutes or until the scan ends.</Notes>
 		</Parameter>
 		<Parameter name="Net Info Check Period" level="5" datatype="Word" address="534" length="2" bitmask="255" dtu="0">
 			<Values min="0" max="65535" default="15" previous="" current="" units="Seconds" />
